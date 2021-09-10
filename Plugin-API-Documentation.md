@@ -16,7 +16,7 @@ function run() {
 ```
 The above code is a fully working plugin that will execute in the bot if ran. You should be able to take this and expand upon is greatly.
 # Installing and Running plugins
-Installing Floatzel plugins is very easy. Simple make your plugin, save it as a .js file and put it in the "plugins" folder in the same folder as Floatzel's jar is. To run the command, simply use the "run" command within discord, giving the argument of the filename of the plugin. So if you installed a plugin with a name of "test.js", you would execute it with "run test"
+Installing Floatzel plugins is very easy. Simple make your plugin, save it as a .js file and put it in the "plugins" folder in the same folder as Floatzel's jar is. To run the command, simply use the "papi run" command within discord, giving the argument of the filename of the plugin. So if you installed a plugin with a name of "test.js", you would execute it with "papi run test"
 # Plugin Requirements
 The following segments will go into more details about what is required out of each plugin before it can run correctly
 ## var ownerCmd (true/false)
